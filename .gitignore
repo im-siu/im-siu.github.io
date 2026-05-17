@@ -1,0 +1,15 @@
+# dependencies
+node_modules/
+
+# build output
+dist/
+
+# generated Astro files
+.astro/
+
+# environment files
+.env
+.env.*
+
+# system files
+.DS_Store

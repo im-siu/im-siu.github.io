@@ -1,0 +1,24 @@
+---
+const navItems = [
+  { href: '/', label: 'Home' },
+  { href: '/about', label: 'About' },
+  { href: '/projects', label: 'Projects' },
+  { href: '/posts', label: 'Posts' },
+];
+---
+
+<header class="site-header">
+  <a class="site-logo" href="/" aria-label="Home">
+    <span class="site-logo__mark" aria-hidden="true"></span>
+    <span>Personal Homepage</span>
+  </a>
+  <nav class="site-nav" aria-label="Primary navigation">
+    {
+      navItems.map((item) => (
+        <a href={item.href} aria-current={item.href === '/' ? 'page' : undefined}>
+          {item.label}
+        </a>
+      ))
+    }
+  </nav>
+</header>

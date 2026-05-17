@@ -1,0 +1,51 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import SiteFooter from '../components/SiteFooter.astro';
+import SiteHeader from '../components/SiteHeader.astro';
+
+const profileName = '임가은(시우)';
+const profileIntro = '다양한 경험을 추구하는 개발자';
+---
+
+<BaseLayout title={`${profileName} | Personal Homepage`} description={profileIntro}>
+  <SiteHeader />
+  <main>
+    <section class="hero">
+      <div class="hero__content">
+        <p class="eyebrow">Personal Homepage</p>
+        <p class="profile-name">{profileName}</p>
+        <h1>안녕하세요. 나를 소개하는 작은 홈페이지입니다.</h1>
+        <p class="hero__lead">{profileIntro}</p>
+        <div class="hero__actions" aria-label="Planned sections">
+          <a href="/about">About</a>
+          <a href="/projects">Projects</a>
+          <a href="/posts">Posts</a>
+        </div>
+      </div>
+      <div class="hero__note" aria-label="Profile summary">
+        <p>Now</p>
+        <strong>Home 첫 버전</strong>
+        <span>이름, 소개, 작업, 글을 하나씩 채워갈 수 있는 시작점입니다.</span>
+      </div>
+    </section>
+
+    <section class="section-grid" aria-label="Future sections">
+      <article>
+        <span>01</span>
+        <h2>About</h2>
+        <p>나를 소개하는 문장, 관심사, 연락 방법을 정리할 공간입니다.</p>
+      </article>
+      <article>
+        <span>02</span>
+        <h2>Projects</h2>
+        <p>완성한 작업과 배우는 과정에서 만든 결과물을 모아둘 공간입니다.</p>
+      </article>
+      <article>
+        <span>03</span>
+        <h2>Posts</h2>
+        <p>기록하고 싶은 생각, 공부한 내용, 프로젝트 회고를 쌓아갈 공간입니다.</p>
+      </article>
+    </section>
+  </main>
+  <SiteFooter />
+</BaseLayout>
